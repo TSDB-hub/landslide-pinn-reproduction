@@ -1,0 +1,6 @@
+# 可选：仅空间制图需要。
+-r requirements.txt
+geopandas>=0.14
+contextily>=1.4
+matplotlib-scalebar>=0.8
+

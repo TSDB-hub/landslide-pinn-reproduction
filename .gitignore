@@ -1,0 +1,49 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw data are downloaded from Zenodo; keep only the directory marker.
+data/raw/*
+!data/raw/.gitkeep
+
+# Papers and course documents remain local.
+*.pdf
+*.doc
+*.docx
+docs/course/
+docs/REPORT_*.md
+
+# Generated experiment outputs, checkpoints, and report figures.
+outputs/**
+!outputs/**/
+!outputs/**/.gitkeep
+*.h5
+*.weights.h5
+*.npz
+
+# Local archives are published separately as GitHub Release assets.
+*.tar.gz
+*.tar.gz.sha256
+*.zip
+*.zip.sha256
+
+# One-off local document-editing utilities contain workstation paths.
+scripts/restore_inline_math.py
+scripts/revise_flagged_prose.py
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

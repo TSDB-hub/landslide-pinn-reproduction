@@ -1,0 +1,4 @@
+# 核心复现锁定到 TensorFlow 2.16 / Keras 3 接口。
+-r requirements-base.txt
+tensorflow==2.16.1
+

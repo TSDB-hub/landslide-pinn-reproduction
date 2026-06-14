@@ -1,0 +1,4 @@
+# Linux/WSL2 NVIDIA GPU 环境。
+-r requirements-base.txt
+tensorflow[and-cuda]==2.16.1
+
